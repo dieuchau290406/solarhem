@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SolarHem · Dashboard v2</title>
+<style>
+:root{--ink:#1d2a2a;--muted:#5b6b6b;--line:#dfe5e3;--brand:#0f6b5c;--accent:#e08a1e;--bg:#f6f8f7}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+header{background:var(--brand);color:#fff;padding:28px 20px 56px}header div,main{max-width:1180px;margin:0 auto}
+h1{margin:0 0 6px;font-size:28px}header p{margin:0;opacity:.9;max-width:780px}
+main{padding:22px 20px 40px}h2{font-size:20px;margin:30px 0 12px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:-34px}
+.kpi{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:8px;padding:12px 14px}
+.kpi b{display:block;font-size:26px;color:var(--brand)}.kpi span{color:var(--muted);font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.btn{background:var(--brand);color:#fff;text-decoration:none;padding:10px 16px;border-radius:6px;font-weight:600}
+.btn.alt{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+.full img{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.card{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}.card img{width:100%;display:block;border-bottom:1px solid var(--line)}
+figcaption{padding:10px 12px}figcaption b{display:block}figcaption span{color:var(--muted);font-size:14px}
+.story{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}.story a{flex:0 0 260px;text-decoration:none;color:var(--muted);font-size:13px}
+.story img{width:100%;border-radius:6px;border:1px solid var(--line)}
+footer{max-width:1180px;margin:0 auto;padding:0 20px 30px;color:var(--muted);font-size:13px}
+</style></head><body>
+<header><div><h1>SolarHem · Điện mặt trời mái nhà TP.HCM</h1>
+<p>Dashboard v2 của Nhóm 5 (P09): Việt Nam đã chuyển nhanh sang điện mặt trời, TP.HCM nắng nhất vào tháng 3–4, và hai khu nên thử nghiệm trước là ven đô (Tân Tạo) và đô thị mới (Tân Hưng).</p></div></header>
+<main>
+<div class="kpis">
+<div class="kpi"><b>10,59%</b><span>điện mặt trời trong tổng điện phát của Việt Nam, 2024</span></div>
+<div class="kpi"><b>+7,02 điểm %</b><span>Việt Nam cao hơn ASEAN-10 gộp (3,57%), 2024</span></div>
+<div class="kpi"><b>198,2</b><span>kWh/m²/tháng — bức xạ đỉnh TP.HCM, tháng 4/2024</span></div>
+<div class="kpi"><b>≈5,4 năm</b><span>hoàn vốn hệ 5 kWp, kịch bản cơ sở (dải 3,2–11,0 năm)</span></div>
+</div>
+<h2>Khám phá tương tác</h2>
+<div class="btns"><a class="btn" href="explorer.html">Mở explorer (so sánh VN – ASEAN)</a><a class="btn alt" href="mix_animation.html">Xem animation cơ cấu điện 2010–2024</a>
+<a class="btn alt" href="files/dashboard_v2.pdf">Tải dashboard PDF</a><a class="btn alt" href="files/dashboard_second_tool_v2.xlsx">Tải bản Excel</a></div>
+<h2>Dashboard v2</h2><div class="full"><a href="img/dashboard_v2.png" target="_blank"><img src="img/dashboard_v2.png" alt="Dashboard v2"></a></div>
+<h2>Biểu đồ chính</h2><div class="grid"><figure class="card"><a href="img/C01.png" target="_blank"><img src="img/C01.png" alt="Cơ cấu nguồn điện Việt Nam 2010–2025" loading="lazy"></a><figcaption><b>Cơ cấu nguồn điện Việt Nam 2010–2025</b><span>Điện mặt trời tăng từ 0,0% (2010) lên 10,3% tổng điện phát (2025).</span></figcaption></figure><figure class="card"><a href="img/C02.png" target="_blank"><img src="img/C02.png" alt="Việt Nam so với ASEAN-10" loading="lazy"></a><figcaption><b>Việt Nam so với ASEAN-10</b><span>Năm 2024: Việt Nam 10,59% so với ASEAN-10 gộp 3,57%, cao hơn 7,02 điểm %.</span></figcaption></figure><figure class="card"><a href="img/C03.png" target="_blank"><img src="img/C03.png" alt="Bức xạ mặt trời TP.HCM theo tháng" loading="lazy"></a><figcaption><b>Bức xạ mặt trời TP.HCM theo tháng</b><span>Đỉnh tháng 4/2024 (198,2) và tháng 3/2025 (190,5 kWh/m²/tháng).</span></figcaption></figure><figure class="card"><a href="img/C04.png" target="_blank"><img src="img/C04.png" alt="Mái có tấm pin theo khu" loading="lazy"></a><figcaption><b>Mái có tấm pin theo khu</b><span>SUB · Tân Tạo 28/134, NEW · Tân Hưng 21/134, OLD 14/131 mái quan sát thấy tấm pin.</span></figcaption></figure><figure class="card"><a href="img/payback.png" target="_blank"><img src="img/payback.png" alt="Hoàn vốn hệ 5 kWp" loading="lazy"></a><figcaption><b>Hoàn vốn hệ 5 kWp</b><span>Kịch bản cơ sở ≈5,4 năm (5,36); dải 3,2–11,0 năm theo vốn và mức dùng điện ban ngày.</span></figcaption></figure><figure class="card"><a href="img/radiation_heatmap_v2.png" target="_blank"><img src="img/radiation_heatmap_v2.png" alt="Bức xạ theo giờ × tháng" loading="lazy"></a><figcaption><b>Bức xạ theo giờ × tháng</b><span>Đỉnh lúc 12 giờ; cao nhất tháng 3 (892 W/m²), sát tháng 4 (887).</span></figcaption></figure></div>
+<h2>Storyboard chiến dịch</h2><div class="story"><a href="img/storyboard_01.png" target="_blank"><img src="img/storyboard_01.png" alt="Khung 01" loading="lazy"><span>Khung 01</span></a><a href="img/storyboard_02.png" target="_blank"><img src="img/storyboard_02.png" alt="Khung 02" loading="lazy"><span>Khung 02</span></a><a href="img/storyboard_03.png" target="_blank"><img src="img/storyboard_03.png" alt="Khung 03" loading="lazy"><span>Khung 03</span></a><a href="img/storyboard_04.png" target="_blank"><img src="img/storyboard_04.png" alt="Khung 04" loading="lazy"><span>Khung 04</span></a><a href="img/storyboard_05.png" target="_blank"><img src="img/storyboard_05.png" alt="Khung 05" loading="lazy"><span>Khung 05</span></a><a href="img/storyboard_06.png" target="_blank"><img src="img/storyboard_06.png" alt="Khung 06" loading="lazy"><span>Khung 06</span></a><a href="img/storyboard_07.png" target="_blank"><img src="img/storyboard_07.png" alt="Khung 07" loading="lazy"><span>Khung 07</span></a></div>
+</main>
+<footer>Nguồn: Ember – Yearly/Monthly Electricity Data; Open-Meteo (một điểm lưới đại diện TP.HCM, 2024–2025); khảo sát 420 mái dọc tuyến ở 3 phường và phỏng vấn 15 hộ của nhóm (chỉ số tổng hợp). Mẫu khảo sát không đại diện toàn TP.HCM; mô hình hoàn vốn là mô phỏng, không phải cam kết.<br>Cập nhật 29/11/2026 23:04 (UTC+7) bằng <code>tools/build_site.py</code>.</footer>
+</body></html>
